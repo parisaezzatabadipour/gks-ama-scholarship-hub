@@ -2,7 +2,7 @@
 A Web Application for GKS &amp; AMA+ Scholarship info with AI chat
 # 🇰🇷 GKS & AMA+ Scholarship Hub
 
-**Live Demo:** [https://yourusername.github.io/gks-scholarship-hub/](https://yourusername.github.io/gks-scholarship-hub/)
+**Live Demo:** [https://yourusername.github.io/gks-scholarship-hub/](https://parisaezzatabadipour.github.io/gks-ama-scholarship-hub/)
 
 A comprehensive web application I built to help international students navigate the Korean scholarship application process.
 
